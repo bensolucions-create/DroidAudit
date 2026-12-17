@@ -1,0 +1,10 @@
+{
+  "name": "droidaudit",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "description": "Local read-only Android software transparency audit (experimental).",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "audit": "node src/cli.mjs" }
+}
